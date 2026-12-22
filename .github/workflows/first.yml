@@ -1,0 +1,13 @@
+name: git action first project
+
+on: push
+
+jobs:
+    wish:
+        runs-on: ubuntu-latest
+        
+        steps:
+            - name: Print Hello Codingwale
+              run: "Hello Codingwale"
+
+            
