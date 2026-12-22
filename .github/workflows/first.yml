@@ -9,3 +9,15 @@ jobs:
         steps:
             - name: Print Hello Codingwale
               run : echo "Hello Codingwale"       
+
+            - name: Display Date
+              run : date
+
+            - name: Display Time
+              run : date +"%H:%M:%S"
+
+            - name: Display Date and Time
+              run : date +"%d-%m-%Y %H:%M:%S"
+
+            - name: Display Project Files
+              run : ls -la
