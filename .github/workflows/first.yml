@@ -8,6 +8,6 @@ jobs:
         
         steps:
             - name: Print Hello Codingwale
-              run: "Hello Codingwale"
+               run: echo "Hello Codingwale"
 
             
