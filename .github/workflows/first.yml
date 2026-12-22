@@ -11,13 +11,13 @@ jobs:
               run : echo "Hello Codingwale"       
 
             - name: Display Date
-              run : date
+              run : echo $(date)
 
-            - name: Display Time
-              run : date +"%H:%M:%S"
+            - name: Print student 
+              run : echo "Renuka Chavan"
 
-            - name: Display Date and Time
-              run : date +"%d-%m-%Y %H:%M:%S"
+            - name: create sample folder
+              run : mkdir sample 
 
             - name: Display Project Files
-              run : ls -la
+              run : ls -ltr
