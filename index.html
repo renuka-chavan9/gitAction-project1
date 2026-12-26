@@ -3,140 +3,122 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CodingWale | Learn. Build. Deploy.</title>
+  <title>CodingWale | Self Hosted Runner</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body class="bg-slate-950 text-white">
+<body class="bg-slate-950 text-white min-h-screen">
 
   <!-- Navbar -->
-  <nav class="flex justify-between items-center px-8 py-5 max-w-7xl mx-auto">
+  <nav class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
     <h1 class="text-3xl font-extrabold text-cyan-400">
       CodingWale<span class="text-white">.</span>
     </h1>
 
-    <div class="hidden md:flex gap-8 text-gray-300">
-      <a href="#home" class="hover:text-cyan-400">Home</a>
-      <a href="#about" class="hover:text-cyan-400">About</a>
-      <a href="#services" class="hover:text-cyan-400">Services</a>
-      <a href="#contact" class="hover:text-cyan-400">Contact</a>
-    </div>
-
-    <a href="#contact"
-       class="bg-cyan-500 text-black px-5 py-2 rounded-lg font-bold hover:bg-cyan-400">
-      Get Started
-    </a>
+    <span class="text-sm text-gray-400">DevOps Project</span>
   </nav>
 
-  <!-- Hero Section -->
-  <section id="home"
-    class="min-h-[80vh] flex flex-col justify-center items-center text-center px-6
-    bg-gradient-to-br from-slate-950 via-blue-950 to-slate-950">
+  <!-- Main Section -->
+  <main class="min-h-[80vh] flex items-center justify-center px-6">
 
-    <span class="bg-cyan-500/10 text-cyan-400 px-5 py-2 rounded-full mb-6">
-      🚀 Welcome to CodingWale
-    </span>
+    <div class="max-w-3xl w-full text-center">
 
-    <h1 class="text-5xl md:text-7xl font-extrabold mb-6">
-      Hello <span class="text-cyan-400">CodingWale!</span>
-    </h1>
-
-    <p class="text-gray-300 text-lg md:text-xl max-w-2xl mb-8">
-      Learn Coding, AWS Cloud, DevOps and Modern Technologies.
-      Build your skills and turn your dreams into reality.
-    </p>
-
-    <div class="flex flex-wrap justify-center gap-4">
-      <a href="#services"
-         class="bg-cyan-500 text-black px-8 py-3 rounded-lg font-bold hover:bg-cyan-400">
-        Explore More
-      </a>
-
-      <a href="#about"
-         class="border border-gray-500 px-8 py-3 rounded-lg hover:bg-white hover:text-black">
-        About Us
-      </a>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="py-20 px-6 max-w-6xl mx-auto text-center">
-    <h2 class="text-4xl font-bold mb-5">
-      About <span class="text-cyan-400">CodingWale</span>
-    </h2>
-
-    <p class="text-gray-400 max-w-3xl mx-auto leading-8">
-      CodingWale is a learning platform for passionate technology learners.
-      Our mission is to make Coding, AWS, Linux, Docker, Kubernetes
-      and DevOps easy to understand through practical learning.
-    </p>
-  </section>
-
-  <!-- Services Section -->
-  <section id="services" class="py-16 bg-slate-900 px-6">
-    <div class="max-w-6xl mx-auto">
-
-      <h2 class="text-4xl text-center font-bold mb-12">
-        What You Will <span class="text-cyan-400">Learn</span>
-      </h2>
-
-      <div class="grid md:grid-cols-3 gap-8">
-
-        <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-cyan-400 transition">
-          <div class="text-5xl mb-5">💻</div>
-          <h3 class="text-2xl font-bold mb-3">Web Development</h3>
-          <p class="text-gray-400">
-            Learn HTML, CSS, JavaScript and Tailwind CSS
-            to build modern websites.
-          </p>
-        </div>
-
-        <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-cyan-400 transition">
-          <div class="text-5xl mb-5">☁️</div>
-          <h3 class="text-2xl font-bold mb-3">AWS Cloud</h3>
-          <p class="text-gray-400">
-            Explore EC2, S3, IAM, VPC and cloud infrastructure.
-          </p>
-        </div>
-
-        <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-cyan-400 transition">
-          <div class="text-5xl mb-5">⚙️</div>
-          <h3 class="text-2xl font-bold mb-3">DevOps</h3>
-          <p class="text-gray-400">
-            Master Linux, Docker, Kubernetes, Git
-            and CI/CD pipelines.
-          </p>
-        </div>
-
+      <!-- Success Icon -->
+      <div class="w-24 h-24 mx-auto mb-8 rounded-full bg-green-500/10
+                  border border-green-500 flex items-center justify-center">
+        <svg class="w-12 h-12 text-green-400" fill="none"
+             stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2.5" d="M5 13l4 4L19 7"/>
+        </svg>
       </div>
+
+      <!-- Status -->
+      <span class="inline-block px-5 py-2 rounded-full
+                   bg-green-500/10 text-green-400 text-sm mb-6">
+        ● SELF-HOSTED RUNNER SETUP DONE
+      </span>
+
+      <!-- Heading -->
+      <h1 class="text-4xl md:text-6xl font-extrabold mb-6">
+        Congratulations!
+        <span class="block text-cyan-400 mt-3">
+          Runner is Ready 🚀
+        </span>
+      </h1>
+
+      <p class="text-gray-400 text-lg leading-8 mb-10">
+        Your GitHub Actions Self-Hosted Runner has been
+        successfully configured and is ready to execute
+        your CI/CD workflows.
+      </p>
+
+      <!-- Details Card -->
+      <div class="bg-slate-900 border border-slate-800
+                  rounded-2xl p-8 text-left mb-8">
+
+        <h2 class="text-2xl font-bold mb-6 text-cyan-400">
+          Deployment Details
+        </h2>
+
+        <div class="space-y-5">
+
+          <div class="flex justify-between border-b border-slate-800 pb-3">
+            <span class="text-gray-400">Project</span>
+            <span class="font-semibold">CodingWale</span>
+          </div>
+
+          <div class="flex justify-between border-b border-slate-800 pb-3">
+            <span class="text-gray-400">Runner Type</span>
+            <span class="font-semibold">Self-Hosted</span>
+          </div>
+
+          <div class="flex justify-between border-b border-slate-800 pb-3">
+            <span class="text-gray-400">Platform</span>
+            <span class="font-semibold">AWS EC2</span>
+          </div>
+
+          <div class="flex justify-between border-b border-slate-800 pb-3">
+            <span class="text-gray-400">CI/CD Tool</span>
+            <span class="font-semibold">GitHub Actions</span>
+          </div>
+
+          <div class="flex justify-between">
+            <span class="text-gray-400">Runner Status</span>
+            <span class="text-green-400 font-bold">Ready</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Tech Stack -->
+      <div class="flex flex-wrap justify-center gap-3 mb-10">
+        <span class="bg-slate-800 px-4 py-2 rounded-lg">AWS EC2</span>
+        <span class="bg-slate-800 px-4 py-2 rounded-lg">GitHub Actions</span>
+        <span class="bg-slate-800 px-4 py-2 rounded-lg">Linux</span>
+        <span class="bg-slate-800 px-4 py-2 rounded-lg">DevOps</span>
+      </div>
+
+      <!-- Button -->
+      <a href="https://github.com"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="inline-block bg-cyan-500 hover:bg-cyan-400
+                text-black font-bold px-8 py-4 rounded-xl transition">
+        Visit GitHub →
+      </a>
+
+      <p class="text-gray-500 text-sm mt-8">
+        Learn. Build. Automate. Deploy.
+      </p>
+
     </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="py-20 px-6 text-center">
-
-    <h2 class="text-4xl font-bold mb-5">
-      Start Your <span class="text-cyan-400">Journey Today!</span>
-    </h2>
-
-    <p class="text-gray-400 mb-8">
-      Learn. Build. Deploy. Repeat.
-    </p>
-
-    <a href="mailto:hello@codingwale.com"
-       class="bg-cyan-500 text-black px-8 py-3 rounded-lg font-bold hover:bg-cyan-400">
-      Contact Us
-    </a>
-
-  </section>
+  </main>
 
   <!-- Footer -->
-  <footer class="border-t border-slate-800 py-6 text-center text-gray-500">
-    <h2 class="text-xl font-bold text-cyan-400 mb-2">
-      CodingWale.
-    </h2>
-    <p>© 2026 CodingWale. All Rights Reserved.</p>
-    <p class="mt-2 text-sm">Made with ❤️ for Developers</p>
+  <footer class="text-center py-6 border-t border-slate-800 text-gray-500">
+    © 2026 CodingWale. All Rights Reserved.
+    <p class="mt-2">Made with ❤️ for DevOps Engineers</p>
   </footer>
 
 </body>
